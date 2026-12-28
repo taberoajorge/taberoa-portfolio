@@ -38,7 +38,6 @@ export function jsonLd(lang: Lang) {
         sameAs: [LINKS.linkedin, LINKS.github],
         knowsAbout: [...STACK, 'AI agents', 'LLM evaluation', 'Full-stack development'],
         award: ['Developer of the Year, Outbuild (2023)', 'Developer of the Year, Outbuild (2024)'],
-        worksFor: { '@type': 'Organization', name: 'Outbuild' },
         homeLocation: { '@type': 'Country', name: 'Mexico' },
         workExample: PROJECTS.map((id) => ({
           '@type': 'SoftwareSourceCode',
